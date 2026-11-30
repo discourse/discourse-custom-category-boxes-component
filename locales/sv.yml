@@ -5,3 +5,8 @@
 # https://translate.discourse.org/
 
 sv:
+  more_topics: "Fler ämnen..."
+  theme_metadata:
+    settings:
+      category_background: "<b>Halvtoner:</b> Välj det här för ett halvtonsmönster som tonar ut mot kategorins bakgrund.<br><b>Korsskraffering:</b> Välj det här för olika mönster med korsskraffering i kategorirutans bakgrund. <br><b>Anpassad:</b> Om du väljer detta ska du ladda upp 4 .png-filer med namnen <span>'custom-0, custom-1 osv.'</span><br><b>Ingen:</b> Välj det här om du vill ha en tom kategoribakgrund."
+      show_banner: "När alternativet är valt visas en banderoll på varje kategorisida med samma utseende som kategorirutan."
